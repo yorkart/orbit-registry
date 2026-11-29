@@ -1,0 +1,177 @@
+{
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T14:12:52+00:00",
+  "tableMode": "capabilities",
+  "changedOnly": false,
+  "summary": {
+    "agentsProbed": 2,
+    "agentsProbedThisRun": 2,
+    "agentsReused": 0,
+    "initializeSuccess": 1,
+    "sessionNewAuthRequired": 0,
+    "features": {
+      "session/list": {
+        "supported": 1,
+        "authRequired": 0,
+        "methodNotFound": 0,
+        "other": 1
+      },
+      "session/fork": {
+        "supported": 0,
+        "authRequired": 0,
+        "methodNotFound": 1,
+        "other": 1
+      },
+      "session/resume": {
+        "supported": 1,
+        "authRequired": 0,
+        "methodNotFound": 0,
+        "other": 1
+      },
+      "session/stop": {
+        "supported": 0,
+        "authRequired": 0,
+        "methodNotFound": 1,
+        "other": 1
+      },
+      "session/set_model": {
+        "supported": 0,
+        "authRequired": 0,
+        "methodNotFound": 1,
+        "other": 1
+      }
+    }
+  },
+  "agents": [
+    {
+      "id": "deepseek-harness",
+      "name": "DeepSeek Harness",
+      "registryVersion": "0.2.1",
+      "repository": "https://github.com/deepseek-ai/deepseek-harness",
+      "website": "https://deepseek.com",
+      "distribution": "npx",
+      "initialize": {
+        "status": "success",
+        "code": null,
+        "message": null
+      },
+      "protocolVersion": 1,
+      "agentInfoVersion": "0.0.1",
+      "authMethods": [
+        "terminal"
+      ],
+      "setModelSignal": false,
+      "capabilities": {
+        "loadSession": false,
+        "sessionList": true,
+        "sessionFork": false,
+        "sessionResume": true,
+        "sessionStop": false,
+        "setModel": false
+      },
+      "sessionNew": {
+        "status": "success",
+        "code": null,
+        "message": null
+      },
+      "methodProbes": {
+        "session/list": {
+          "status": "success",
+          "code": null,
+          "message": null
+        },
+        "session/fork": {
+          "status": "method_not_found",
+          "code": -32601,
+          "message": "\"Method not found\": session/fork"
+        },
+        "session/resume": {
+          "status": "invalid_params",
+          "code": -32602,
+          "message": "Invalid params: session is already active: 1e00fa04-89ad-4bca-80e5-de1e898ced5a"
+        },
+        "session/stop": {
+          "status": "method_not_found",
+          "code": -32601,
+          "message": "\"Method not found\": session/stop"
+        },
+        "session/set_model": {
+          "status": "method_not_found",
+          "code": -32601,
+          "message": "\"Method not found\": session/set_model"
+        }
+      },
+      "stderrTail": "npm warn deprecated node-domexception@1.0.0: Use your platform's native DOMException instead",
+      "commandPreview": "npx --prefix /home/runner/work/_temp/matrix-sandbox/npx/deepseek-harness --yes",
+      "workspaceCwd": "/home/runner/work/_temp/matrix-sandbox/npx/deepseek-harness/workspace",
+      "durationSeconds": 45.466,
+      "processExitCode": -15,
+      "probedAt": "2026-11-29T14:12:52+00:00",
+      "reusedFromPrevious": false
+    },
+    {
+      "id": "traecli",
+      "name": "TRAE CLI",
+      "registryVersion": "0.216.0",
+      "repository": null,
+      "website": "https://www.trae.cn/",
+      "distribution": "binary",
+      "initialize": {
+        "status": "process_error",
+        "code": null,
+        "message": "Download failed"
+      },
+      "protocolVersion": null,
+      "agentInfoVersion": null,
+      "authMethods": [],
+      "setModelSignal": false,
+      "capabilities": {
+        "loadSession": false,
+        "sessionList": false,
+        "sessionFork": false,
+        "sessionResume": false,
+        "sessionStop": false,
+        "setModel": false
+      },
+      "sessionNew": {
+        "status": "not_probed",
+        "code": null,
+        "message": null
+      },
+      "methodProbes": {
+        "session/list": {
+          "status": "not_probed",
+          "code": null,
+          "message": null
+        },
+        "session/fork": {
+          "status": "not_probed",
+          "code": null,
+          "message": null
+        },
+        "session/resume": {
+          "status": "not_probed",
+          "code": null,
+          "message": null
+        },
+        "session/stop": {
+          "status": "not_probed",
+          "code": null,
+          "message": null
+        },
+        "session/set_model": {
+          "status": "not_probed",
+          "code": null,
+          "message": null
+        }
+      },
+      "stderrTail": null,
+      "commandPreview": null,
+      "workspaceCwd": "/home/runner/work/_temp/matrix-sandbox/binary/traecli/workspace",
+      "durationSeconds": null,
+      "processExitCode": null,
+      "probedAt": "2026-11-29T14:12:52+00:00",
+      "reusedFromPrevious": false
+    }
+  ]
+}
