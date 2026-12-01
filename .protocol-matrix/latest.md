@@ -1,6 +1,6 @@
-# ACP Protocol Adaptation Matrix — 2026-11-30
+# ACP Protocol Adaptation Matrix — 2026-12-01
 
-_Generated at 2026-11-30T16:52:37+00:00_
+_Generated at 2026-12-01T23:50:08+00:00_
 
 - Agents in report: **2**
 - Probed this run: **2**
@@ -14,7 +14,7 @@ Legend: `Capabilities` lists the capabilities advertised in the `initialize` res
 Agent             Version  Dist    Init  Auth      Capabilities                                           
 ----------------  -------  ------  ----  --------  -------------------------------------------------------
 deepseek-harness  0.2.1    npx     ok    terminal  session/list, session/resume                           
-traecli           0.216.0  binary  ok    agent     loadSession, session/list, session/fork, session/resume
+traecli           0.218.0  binary  ok    agent     loadSession, session/list, session/fork, session/resume
 ```
 
 ## Method Probe Summary
