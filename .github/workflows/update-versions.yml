@@ -356,7 +356,7 @@ jobs:
           check-latest: true
 
       - name: Install uv
-        uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d
+        uses: astral-sh/setup-uv@2a39bcff78b189a5800d31cfcf0205c7a3e8381e
 
       - name: Verify updated agents
         env:
@@ -592,7 +592,7 @@ jobs:
           PY
 
       - name: Install uv
-        uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d
+        uses: astral-sh/setup-uv@2a39bcff78b189a5800d31cfcf0205c7a3e8381e
 
       # URLs of the committed agents were checked in verify-updates; the rest are unchanged from main
       - name: Validate registry build
