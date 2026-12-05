@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-04",
-  "generatedAt": "2026-12-04T05:55:44+00:00",
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T14:19:15+00:00",
   "tableMode": "capabilities",
   "changedOnly": false,
   "summary": {
@@ -88,7 +88,7 @@
         "session/resume": {
           "status": "invalid_params",
           "code": -32602,
-          "message": "Invalid params: session is already active: ae64a0b1-6eaa-4142-869a-d6e7537c5989"
+          "message": "Invalid params: session is already active: 07be0ee8-6725-452d-8e3b-2c44a28298f4"
         },
         "session/stop": {
           "status": "method_not_found",
@@ -104,9 +104,9 @@
       "stderrTail": "npm warn deprecated node-domexception@1.0.0: Use your platform's native DOMException instead",
       "commandPreview": "npx --prefix /home/runner/work/_temp/matrix-sandbox/npx/deepseek-harness --yes",
       "workspaceCwd": "/home/runner/work/_temp/matrix-sandbox/npx/deepseek-harness/workspace",
-      "durationSeconds": 48.07,
+      "durationSeconds": 28.268,
       "processExitCode": -15,
-      "probedAt": "2026-12-04T05:55:44+00:00",
+      "probedAt": "2026-12-05T14:19:15+00:00",
       "reusedFromPrevious": false
     },
     {
@@ -167,12 +167,12 @@
           "message": "Resource not found"
         }
       },
-      "stderrTail": "2026-12-04T05:56:43.809828Z ERROR failed to refresh available models: No Trae auth token available for Trae model fetch",
+      "stderrTail": "2026-12-05T14:19:56.901889Z ERROR failed to refresh available models: No Trae auth token available for Trae model fetch",
       "commandPreview": "/home/runner/work/_temp/matrix-sandbox/binary/traecli/extracted/bin/traecli acp serve",
       "workspaceCwd": "/home/runner/work/_temp/matrix-sandbox/binary/traecli/workspace",
-      "durationSeconds": 10.84,
+      "durationSeconds": 13.204,
       "processExitCode": -15,
-      "probedAt": "2026-12-04T05:55:44+00:00",
+      "probedAt": "2026-12-05T14:19:15+00:00",
       "reusedFromPrevious": false
     }
   ]
