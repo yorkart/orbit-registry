@@ -1,0 +1,179 @@
+{
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T14:23:12+00:00",
+  "tableMode": "capabilities",
+  "changedOnly": false,
+  "summary": {
+    "agentsProbed": 2,
+    "agentsProbedThisRun": 2,
+    "agentsReused": 0,
+    "initializeSuccess": 2,
+    "sessionNewAuthRequired": 1,
+    "features": {
+      "session/list": {
+        "supported": 1,
+        "authRequired": 1,
+        "methodNotFound": 0,
+        "other": 0
+      },
+      "session/fork": {
+        "supported": 0,
+        "authRequired": 1,
+        "methodNotFound": 1,
+        "other": 0
+      },
+      "session/resume": {
+        "supported": 1,
+        "authRequired": 1,
+        "methodNotFound": 0,
+        "other": 0
+      },
+      "session/stop": {
+        "supported": 0,
+        "authRequired": 0,
+        "methodNotFound": 2,
+        "other": 0
+      },
+      "session/set_model": {
+        "supported": 1,
+        "authRequired": 0,
+        "methodNotFound": 1,
+        "other": 0
+      }
+    }
+  },
+  "agents": [
+    {
+      "id": "deepseek-harness",
+      "name": "DeepSeek Harness",
+      "registryVersion": "0.2.1",
+      "repository": "https://github.com/deepseek-ai/deepseek-harness",
+      "website": "https://deepseek.com",
+      "distribution": "npx",
+      "initialize": {
+        "status": "success",
+        "code": null,
+        "message": null
+      },
+      "protocolVersion": 1,
+      "agentInfoVersion": "0.0.1",
+      "authMethods": [
+        "terminal"
+      ],
+      "setModelSignal": false,
+      "capabilities": {
+        "loadSession": false,
+        "sessionList": true,
+        "sessionFork": false,
+        "sessionResume": true,
+        "sessionStop": false,
+        "setModel": false
+      },
+      "sessionNew": {
+        "status": "success",
+        "code": null,
+        "message": null
+      },
+      "methodProbes": {
+        "session/list": {
+          "status": "success",
+          "code": null,
+          "message": null
+        },
+        "session/fork": {
+          "status": "method_not_found",
+          "code": -32601,
+          "message": "\"Method not found\": session/fork"
+        },
+        "session/resume": {
+          "status": "invalid_params",
+          "code": -32602,
+          "message": "Invalid params: session is already active: af6cbb6b-47e7-44f7-bd88-a897a5deed5a"
+        },
+        "session/stop": {
+          "status": "method_not_found",
+          "code": -32601,
+          "message": "\"Method not found\": session/stop"
+        },
+        "session/set_model": {
+          "status": "method_not_found",
+          "code": -32601,
+          "message": "\"Method not found\": session/set_model"
+        }
+      },
+      "stderrTail": "npm warn deprecated node-domexception@1.0.0: Use your platform's native DOMException instead",
+      "commandPreview": "npx --prefix /home/runner/work/_temp/matrix-sandbox/npx/deepseek-harness --yes",
+      "workspaceCwd": "/home/runner/work/_temp/matrix-sandbox/npx/deepseek-harness/workspace",
+      "durationSeconds": 37.23,
+      "processExitCode": -15,
+      "probedAt": "2026-12-06T14:23:12+00:00",
+      "reusedFromPrevious": false
+    },
+    {
+      "id": "traecli",
+      "name": "TRAE CLI",
+      "registryVersion": "0.218.0",
+      "repository": null,
+      "website": "https://www.trae.cn/",
+      "distribution": "binary",
+      "initialize": {
+        "status": "success",
+        "code": null,
+        "message": null
+      },
+      "protocolVersion": 1,
+      "agentInfoVersion": "0.218.0",
+      "authMethods": [
+        "agent"
+      ],
+      "setModelSignal": false,
+      "capabilities": {
+        "loadSession": true,
+        "sessionList": true,
+        "sessionFork": true,
+        "sessionResume": true,
+        "sessionStop": false,
+        "setModel": false
+      },
+      "sessionNew": {
+        "status": "auth_required",
+        "code": -32000,
+        "message": "Authentication required"
+      },
+      "methodProbes": {
+        "session/list": {
+          "status": "auth_required",
+          "code": -32000,
+          "message": "Authentication required"
+        },
+        "session/fork": {
+          "status": "auth_required",
+          "code": -32000,
+          "message": "Authentication required"
+        },
+        "session/resume": {
+          "status": "auth_required",
+          "code": -32000,
+          "message": "Authentication required"
+        },
+        "session/stop": {
+          "status": "method_not_found",
+          "code": -32601,
+          "message": "Method not found"
+        },
+        "session/set_model": {
+          "status": "resource_not_found",
+          "code": -32002,
+          "message": "Resource not found"
+        }
+      },
+      "stderrTail": "2026-12-06T14:23:57.919620Z ERROR failed to refresh available models: No Trae auth token available for Trae model fetch",
+      "commandPreview": "/home/runner/work/_temp/matrix-sandbox/binary/traecli/extracted/bin/traecli acp serve",
+      "workspaceCwd": "/home/runner/work/_temp/matrix-sandbox/binary/traecli/workspace",
+      "durationSeconds": 8.182,
+      "processExitCode": -15,
+      "probedAt": "2026-12-06T14:23:12+00:00",
+      "reusedFromPrevious": false
+    }
+  ]
+}
