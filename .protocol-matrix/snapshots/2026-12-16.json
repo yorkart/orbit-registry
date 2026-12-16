@@ -1,44 +1,44 @@
 {
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T01:07:21+00:00",
+  "generatedAt": "2026-12-16T15:57:02+00:00",
   "tableMode": "capabilities",
   "changedOnly": false,
   "summary": {
     "agentsProbed": 2,
     "agentsProbedThisRun": 2,
     "agentsReused": 0,
-    "initializeSuccess": 2,
-    "sessionNewAuthRequired": 1,
+    "initializeSuccess": 1,
+    "sessionNewAuthRequired": 0,
     "features": {
       "session/list": {
         "supported": 1,
-        "authRequired": 1,
+        "authRequired": 0,
         "methodNotFound": 0,
-        "other": 0
+        "other": 1
       },
       "session/fork": {
         "supported": 0,
-        "authRequired": 1,
+        "authRequired": 0,
         "methodNotFound": 1,
-        "other": 0
+        "other": 1
       },
       "session/resume": {
         "supported": 1,
-        "authRequired": 1,
+        "authRequired": 0,
         "methodNotFound": 0,
-        "other": 0
+        "other": 1
       },
       "session/stop": {
         "supported": 0,
         "authRequired": 0,
-        "methodNotFound": 2,
-        "other": 0
+        "methodNotFound": 1,
+        "other": 1
       },
       "session/set_model": {
-        "supported": 1,
+        "supported": 0,
         "authRequired": 0,
         "methodNotFound": 1,
-        "other": 0
+        "other": 1
       }
     }
   },
@@ -88,7 +88,7 @@
         "session/resume": {
           "status": "invalid_params",
           "code": -32602,
-          "message": "Invalid params: session is already active: 707758d8-e7b6-40ba-abd7-d1c14cc30c06"
+          "message": "Invalid params: session is already active: b8790208-5c7a-4677-a5c9-2820771f5ae4"
         },
         "session/stop": {
           "status": "method_not_found",
@@ -104,9 +104,9 @@
       "stderrTail": "npm warn deprecated node-domexception@1.0.0: Use your platform's native DOMException instead",
       "commandPreview": "npx --prefix /home/runner/work/_temp/matrix-sandbox/npx/deepseek-harness --yes",
       "workspaceCwd": "/home/runner/work/_temp/matrix-sandbox/npx/deepseek-harness/workspace",
-      "durationSeconds": 41.871,
+      "durationSeconds": 42.769,
       "processExitCode": -15,
-      "probedAt": "2026-12-16T01:07:21+00:00",
+      "probedAt": "2026-12-16T15:57:02+00:00",
       "reusedFromPrevious": false
     },
     {
@@ -117,62 +117,60 @@
       "website": "https://www.trae.cn/",
       "distribution": "binary",
       "initialize": {
-        "status": "success",
+        "status": "process_error",
         "code": null,
-        "message": null
+        "message": "Download failed"
       },
-      "protocolVersion": 1,
-      "agentInfoVersion": "0.218.0",
-      "authMethods": [
-        "agent"
-      ],
+      "protocolVersion": null,
+      "agentInfoVersion": null,
+      "authMethods": [],
       "setModelSignal": false,
       "capabilities": {
-        "loadSession": true,
-        "sessionList": true,
-        "sessionFork": true,
-        "sessionResume": true,
+        "loadSession": false,
+        "sessionList": false,
+        "sessionFork": false,
+        "sessionResume": false,
         "sessionStop": false,
         "setModel": false
       },
       "sessionNew": {
-        "status": "auth_required",
-        "code": -32000,
-        "message": "Authentication required"
+        "status": "not_probed",
+        "code": null,
+        "message": null
       },
       "methodProbes": {
         "session/list": {
-          "status": "auth_required",
-          "code": -32000,
-          "message": "Authentication required"
+          "status": "not_probed",
+          "code": null,
+          "message": null
         },
         "session/fork": {
-          "status": "auth_required",
-          "code": -32000,
-          "message": "Authentication required"
+          "status": "not_probed",
+          "code": null,
+          "message": null
         },
         "session/resume": {
-          "status": "auth_required",
-          "code": -32000,
-          "message": "Authentication required"
+          "status": "not_probed",
+          "code": null,
+          "message": null
         },
         "session/stop": {
-          "status": "method_not_found",
-          "code": -32601,
-          "message": "Method not found"
+          "status": "not_probed",
+          "code": null,
+          "message": null
         },
         "session/set_model": {
-          "status": "resource_not_found",
-          "code": -32002,
-          "message": "Resource not found"
+          "status": "not_probed",
+          "code": null,
+          "message": null
         }
       },
-      "stderrTail": "2026-12-16T01:08:28.972676Z ERROR failed to refresh available models: No Trae auth token available for Trae model fetch",
-      "commandPreview": "/home/runner/work/_temp/matrix-sandbox/binary/traecli/extracted/bin/traecli acp serve",
+      "stderrTail": null,
+      "commandPreview": null,
       "workspaceCwd": "/home/runner/work/_temp/matrix-sandbox/binary/traecli/workspace",
-      "durationSeconds": 25.374,
-      "processExitCode": -15,
-      "probedAt": "2026-12-16T01:07:21+00:00",
+      "durationSeconds": null,
+      "processExitCode": null,
+      "probedAt": "2026-12-16T15:57:02+00:00",
       "reusedFromPrevious": false
     }
   ]
