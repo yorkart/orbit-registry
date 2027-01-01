@@ -1,6 +1,6 @@
-# ACP Protocol Adaptation Matrix — 2026-12-31
+# ACP Protocol Adaptation Matrix — 2027-01-01
 
-_Generated at 2026-12-31T13:03:09+00:00_
+_Generated at 2027-01-01T13:37:25+00:00_
 
 - Agents in report: **2**
 - Probed this run: **2**
